@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Pribadi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Welcome to My Website</h1>
+        <p>Riva Nabila</p>
+    </header>
+
+    <!-- Tombol Navigasi -->
+    <nav>
+        <a href="#home" class="nav-button">Home</a>
+        <a href="#biodata" class="nav-button">Biodata</a>
+        <a href="#about" class="nav-button">About</a>
+    </nav>
+
+    <section id="home" class="card">
+        <img src="fotoriva.jpeg" alt="Foto Riva">
+        <h2>Halo 👋</h2>
+         <p>
+        Selamat datang di website pribadi saya. Website ini dibuat sebagai
+        media untuk memperkenalkan diri serta membagikan informasi mengenai
+        latar belakang, minat, dan aktivitas yang saya tekuni.
+    </p>
+
+    <p>
+        Saya merupakan mahasiswa Fakultas Ilmu Komputer dengan program studi
+        Teknik Informatika yang memiliki ketertarikan pada dunia teknologi,
+        khususnya dalam pengembangan website dan aplikasi berbasis web.
+    </p>
+
+    <p>
+        Melalui website ini, saya berharap dapat memberikan gambaran singkat
+        tentang diri saya, mulai dari biodata, hobi, hingga minat di bidang
+        teknologi informasi. Terima kasih telah berkunjung, semoga website ini
+        dapat memberikan informasi yang bermanfaat.
+    </p>
+    </section>
+
+    <section id="biodata" class="card">
+        <h2>Biodata</h2>
+
+         <p class="biodata-desc">
+  Berikut adalah informasi singkat mengenai data diri saya yang mencakup identitas, serta minat dan keahlian dasar di bidang teknologi
+  informasi.
+</p>
+
+        <div id="isiBiodata">
+
+  <div class="row">
+    <span class="label">Nama Lengkap</span>
+    <span class="colon">:</span>
+    <span class="value">Riva Nabila</span>
+  </div>
+
+  <div class="row">
+    <span class="label">Nomor Induk Mahasiswa (NIM)</span>
+    <span class="colon">:</span>
+    <span class="value">2455201002</span>
+  </div>
+
+  <div class="row">
+    <span class="label">Fakultas</span>
+    <span class="colon">:</span>
+    <span class="value">Ilmu Komputer</span>
+  </div>
+
+  <div class="row">
+    <span class="label">Program Studi</span>
+    <span class="colon">:</span>
+    <span class="value">Teknik Informatika</span>
+  </div>
+
+  <div class="row">
+    <span class="label">Status</span>
+    <span class="colon">:</span>
+    <span class="value">Mahasiswa Aktif</span>
+  </div>
+
+  <div class="row">
+    <span class="label">Hobi</span>
+    <span class="colon">:</span>
+    <span class="value">Memasak dan Bermain Futsal</span>
+  </div>
+
+  <div class="row">
+    <span class="label">Keahlian Dasar</span>
+    <span class="colon">:</span>
+    <span class="value">HTML, CSS, dan JavaScript</span>
+  </div>
+
+  <div class="row">
+    <span class="label">Motto Hidup</span>
+    <span class="colon">:</span>
+    <span class="value">Terus belajar, berkembang, dan tidak takut mencoba hal baru</span>
+  </div>
+
+
+</div>
+
+        <button onclick="gantiBackground()">Ganti Background</button>
+    </section>
+
+    <section id="about" class="card tentang">
+        <h2>Tentang Saya</h2>
+          <p>
+Saya adalah mahasiswa Fakultas Ilmu Komputer dengan program studi Teknik Informatika
+yang memiliki minat besar terhadap perkembangan teknologi informasi. Ketertarikan
+saya pada dunia teknologi dimulai dari rasa ingin tahu terhadap cara kerja sistem,
+aplikasi, serta website yang sering digunakan dalam kehidupan sehari-hari.
+</p>
+
+<p>
+Selama menjalani perkuliahan, saya mempelajari berbagai dasar dalam bidang informatika,
+seperti pemrograman, struktur data, basis data, serta pengembangan website. Melalui
+pembelajaran tersebut, saya mulai memahami bagaimana sebuah sistem dirancang,
+dibangun, dan dikembangkan agar dapat memberikan solusi yang efektif dan efisien.
+</p>
+
+<p>
+Saya memiliki ketertarikan khusus pada pengembangan web dan desain antarmuka pengguna
+(UI/UX). Bagi saya, sebuah website tidak hanya harus berfungsi dengan baik, tetapi
+juga harus memiliki tampilan yang menarik, mudah digunakan, dan memberikan pengalaman
+pengguna yang nyaman. Oleh karena itu, saya terus berusaha mengembangkan kemampuan
+dalam penggunaan HTML, CSS, dan JavaScript.
+</p>
+
+<p>
+Selain kegiatan akademik, saya juga senang mengisi waktu luang dengan berbagai
+aktivitas yang bersifat produktif. Memasak menjadi salah satu hobi yang saya tekuni
+karena dapat melatih kreativitas dan ketelitian. Di samping itu, saya juga gemar
+bermain futsal sebagai sarana untuk menjaga kesehatan fisik, meningkatkan kerja sama
+tim, serta melatih kedisiplinan.
+</p>
+
+<p>
+Melalui website pribadi ini, saya berharap dapat memperkenalkan diri secara lebih
+lengkap, sekaligus menjadi media untuk menampilkan informasi, pengalaman, serta
+perkembangan kemampuan yang saya miliki di bidang teknologi informasi. Saya juga
+berharap website ini dapat menjadi langkah awal untuk terus belajar, berkembang,
+dan berkontribusi secara positif di dunia teknologi.
+</p>
+    </section>
+
+      <!-- Bagian Kontak -->
+<section id="contact" class="card">
+    <h2>Hubungi Saya</h2>
+    <p>Jika Anda ingin menghubungi saya, silakan gunakan informasi di bawah ini.</p>
+    
+    <p>Email: <a href="https://mail.google.com/mail/?view=cm&fs=1&to=rivanabila62@gmail.com">rivanabila62@gmail.com</a></p>
+    <p>Instagram: <a href="https://instagram.com/whos.lqlq" target="_blank">whos.lqlq</a></p>
+</section>
+
+</footer>
+
+    <footer>
+        <p>© 2025 Riva Nabila</p>
+    </footer>
+
+    <script src="script.js"></script>
+    
+</body>
+</html>
